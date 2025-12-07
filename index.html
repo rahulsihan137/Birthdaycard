@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Friend Cards</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #fce4ec;
+        padding: 50px;
+        gap: 50px;
+    }
+
+    .card {
+        width: 350px;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    }
+
+    .birthday {
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        color: #fff;
+    }
+
+    .sorry {
+        background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+        color: #333;
+    }
+
+    .card h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+        font-weight: 700;
+    }
+
+    .card p {
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+    }
+
+    .card .emoji {
+        font-size: 50px;
+        margin-bottom: 15px;
+        animation: float 2s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    .button {
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: all 0.3s ease;
+    }
+
+    .birthday .button {
+        background-color: #fff;
+        color: #ff6f91;
+    }
+
+    .birthday .button:hover {
+        background-color: #ff6f91;
+        color: #fff;
+    }
+
+    .sorry .button {
+        background-color: #fff;
+        color: #3498db;
+    }
+
+    .sorry .button:hover {
+        background-color: #3498db;
+        color: #fff;
+    }
+
+</style>
+</head>
+<body>
+
+<!-- Belated Birthday Card -->
+<div class="card birthday">
+    <div class="emoji">🎂</div>
+    <h2>Belated Happy Birthday!</h2>
+    <p>Hey lovely! Sorry for the late wishes, but my warm hugs and best wishes are always with you. May this year bring you endless joy, love, and beautiful memories. You deserve all the happiness in the world!</p>
+    <a href="celebrate.html" class="button">Celebrate Now</a>
+</div>
+
+<!-- Sorry Card -->
+<div class="card sorry">
+    <div class="emoji">💌</div>
+    <h2>I'm Sorry!</h2>
+    <p>Dear friend, I truly regret the mistake and want to apologize from my heart. I hope you can forgive me, and we can continue sharing wonderful moments together. Your friendship means the world to me!</p>
+    <a href="forgive.html" class="button">Forgive Me</a>
+</div>
+
+</body>
+</html>
